@@ -3,198 +3,378 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>The Developers | Web Development Team</title>
+    <title>Oxygen Gym — Train. Sweat. Transform.</title>
+    <meta
+      name="description"
+      content="Oxygen Gym — premium fitness experience with modern equipment, expert trainers and flexible memberships."
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <header class="site-header">
+    <!-- 3D custom cursor -->
+    <div class="cursor3d" aria-hidden="true">
+      <div class="cursor3d-inner">
+        <span class="face front"></span>
+        <span class="face back"></span>
+        <span class="face right"></span>
+        <span class="face left"></span>
+        <span class="face top"></span>
+        <span class="face bottom"></span>
+      </div>
+    </div>
+    <div class="cursor3d-trail" aria-hidden="true"></div>
+
+    <!-- Intro: supercar breaks through wall -->
+    <section class="intro" id="intro" aria-label="Intro animation">
+      <div class="intro-sky"></div>
+      <div class="intro-road"></div>
+
+      <div class="wall" aria-hidden="true">
+        <div class="bricks"></div>
+        <div class="crack-hole"></div>
+      </div>
+
+      <div class="debris-layer" aria-hidden="true">
+        <span class="debris d1"></span>
+        <span class="debris d2"></span>
+        <span class="debris d3"></span>
+        <span class="debris d4"></span>
+        <span class="debris d5"></span>
+        <span class="debris d6"></span>
+        <span class="debris d7"></span>
+        <span class="debris d8"></span>
+        <span class="debris d9"></span>
+        <span class="debris d10"></span>
+      </div>
+
+      <div class="supercar" aria-hidden="true">
+        <svg viewBox="0 0 360 130" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="bodyGrad" x1="0" x2="0" y1="0" y2="1">
+              <stop offset="0%" stop-color="#fafafa" />
+              <stop offset="55%" stop-color="#9c9c9c" />
+              <stop offset="100%" stop-color="#0a0a0a" />
+            </linearGradient>
+            <linearGradient id="glass" x1="0" x2="0" y1="0" y2="1">
+              <stop offset="0%" stop-color="#fff" stop-opacity=".9" />
+              <stop offset="100%" stop-color="#bdbdbd" stop-opacity=".35" />
+            </linearGradient>
+            <radialGradient id="head" cx="0.5" cy="0.5" r="0.5">
+              <stop offset="0%" stop-color="#ffffff" />
+              <stop offset="60%" stop-color="#f0f0f0" stop-opacity=".9" />
+              <stop offset="100%" stop-color="#f0f0f0" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+
+          <!-- Shadow -->
+          <ellipse cx="180" cy="118" rx="150" ry="6" fill="rgba(0,0,0,.45)" />
+
+          <!-- Body lower -->
+          <path
+            d="M10,95 L40,72 Q70,52 110,48 L210,42 Q260,40 295,58 L340,80 Q350,86 350,95 L350,105 Q350,112 342,112 L18,112 Q10,112 10,105 Z"
+            fill="url(#bodyGrad)"
+          />
+          <!-- Body upper / cabin -->
+          <path
+            d="M95,55 Q120,28 170,26 L215,28 Q255,32 275,55 L275,72 L95,72 Z"
+            fill="url(#bodyGrad)"
+          />
+          <!-- Windshield + windows -->
+          <path
+            d="M110,58 Q130,38 170,36 L210,38 Q245,40 260,58 L260,68 L110,68 Z"
+            fill="url(#glass)"
+          />
+          <line x1="186" y1="40" x2="186" y2="68" stroke="#222" stroke-width="1.4" opacity=".7" />
+
+          <!-- Side accent -->
+          <path
+            d="M40,90 L320,90"
+            stroke="#ffffff"
+            stroke-width="1.5"
+            opacity=".8"
+          />
+
+          <!-- Air intake -->
+          <rect x="48" y="92" width="40" height="10" rx="3" fill="#000" opacity=".85" />
+          <rect x="270" y="92" width="40" height="10" rx="3" fill="#000" opacity=".85" />
+
+          <!-- Headlight glow -->
+          <circle cx="38" cy="86" r="20" fill="url(#head)" />
+          <circle cx="38" cy="86" r="7" fill="#ffffff" />
+
+          <!-- Wheels -->
+          <g>
+            <circle cx="85" cy="112" r="18" fill="#000" />
+            <circle cx="85" cy="112" r="9" fill="#222" />
+            <circle cx="85" cy="112" r="4" fill="#f5f5f5" />
+          </g>
+          <g>
+            <circle cx="275" cy="112" r="18" fill="#000" />
+            <circle cx="275" cy="112" r="9" fill="#222" />
+            <circle cx="275" cy="112" r="4" fill="#f5f5f5" />
+          </g>
+
+          <!-- Spoiler -->
+          <path d="M315,72 L345,68 L345,76 L320,80 Z" fill="#0a0a0a" />
+
+          <!-- Exhaust flame trail -->
+          <g class="flame">
+            <path d="M345,90 L380,82 L380,98 L345,100 Z" fill="#ffffff" />
+            <path d="M345,93 L370,90 L370,98 L345,98 Z" fill="#dadada" />
+          </g>
+        </svg>
+      </div>
+
+      <!-- Gym name reveal -->
+      <div class="brand-reveal" aria-hidden="true">
+        <h1 class="brand-name">
+          <span>O</span><span>X</span><span>Y</span><span>G</span><span>E</span><span>N</span>
+          <span class="space">&nbsp;</span>
+          <span>G</span><span>Y</span><span>M</span>
+        </h1>
+        <p class="brand-tag">Breathe. Train. Transform.</p>
+        <a class="scroll-hint" href="#home">Scroll Down ↓</a>
+      </div>
+
+
+      <button class="skip-intro" type="button" aria-label="Skip intro">Skip Intro</button>
+    </section>
+
+    <!-- Sticky header -->
+    <header class="site-header" id="home">
       <nav class="navbar" aria-label="Primary navigation">
-        <a class="brand" href="#home">The Developers</a>
+        <a class="brand" href="#home">
+          <span class="brand-mark">O₂</span>
+          <span class="brand-text">Oxygen Gym</span>
+        </a>
         <div class="nav-links">
-          <a href="#team">Team</a>
-          <a href="#works">Works</a>
-          <a href="#profession">Profession</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#power">Power</a>
+          <a href="#membership">Membership</a>
           <a href="#contact">Contact</a>
         </div>
       </nav>
     </header>
 
     <main>
-      <section class="hero" id="home">
-        <div class="hero-glow hero-glow-one"></div>
-        <div class="hero-glow hero-glow-two"></div>
+      <!-- Hero summary -->
+      <section class="hero">
+        <div class="hero-bg"></div>
         <div class="hero-content">
-          <p class="eyebrow">Creative Web Development Team</p>
-          <h1>
-            <span class="intro-text">Welcome to</span>
-            <span class="animated-name" aria-label="The Developers">
-              <span>T</span><span>h</span><span>e</span>
-              <span>D</span><span>e</span><span>v</span><span>e</span><span>l</span><span>o</span><span>p</span><span>e</span><span>r</span><span>s</span>
-            </span>
-          </h1>
-          <p class="hero-description">
-            Hum modern websites, responsive interfaces aur powerful digital
-            experiences banate hain jo business ko online grow karte hain.
+          <p class="eyebrow">Welcome to</p>
+          <h2 class="hero-title">
+            The Powerhouse of <span class="accent">Strength</span>
+          </h2>
+          <p class="hero-desc">
+            Modern equipment, expert trainers, and a vibe that makes every rep feel iconic.
+            Every workout at Oxygen Gym is a transformation.
           </p>
           <div class="hero-actions">
-            <a class="primary-button" href="#works">See Our Works</a>
+            <a class="primary-button" href="#membership">View Memberships</a>
             <a class="secondary-button" href="#contact">Contact Us</a>
           </div>
-        </div>
-        <div class="hero-card" aria-label="Developer dashboard preview">
-          <div class="card-topbar">
-            <span></span><span></span><span></span>
+
+          <div class="hero-stats">
+            <div><strong>500+</strong><span>Happy Members</span></div>
+            <div><strong>25+</strong><span>Machines</span></div>
+            <div><strong>6 AM – 11 PM</strong><span>Open Daily</span></div>
           </div>
-          <pre><code>&lt;section class="dream"&gt;
-  &lt;design&gt;Beautiful UI&lt;/design&gt;
-  &lt;code&gt;Clean Website&lt;/code&gt;
-  &lt;launch&gt;Fast Delivery&lt;/launch&gt;
-&lt;/section&gt;</code></pre>
         </div>
       </section>
 
-      <section class="section team-section" id="team">
+      <!-- Gallery: shuffles on hover/touch -->
+      <section class="section gallery-section" id="gallery">
         <div class="section-heading">
-          <p class="eyebrow">Development Partners</p>
-          <h2>Hamari development team ke partners</h2>
-          <p>
-            Skilled designers, developers aur creators jo har project ko
-            professional finish dete hain.
+          <p class="eyebrow">Step Inside</p>
+          <h2>Take a look at <span class="accent">Oxygen Gym</span></h2>
+          <p class="muted">
+            Tap or hover any photo — the gallery shuffles. Modern equipment,
+            spacious floor, and a fully air-conditioned setup.
           </p>
         </div>
-        <div class="team-grid">
-          <article class="team-card">
-            <img
-              src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80"
-              alt="Aarav Sharma, frontend developer"
-            />
-            <div>
-              <h3>Aarav Sharma</h3>
-              <p>Frontend Developer</p>
-            </div>
-          </article>
-          <article class="team-card">
-            <img
-              src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=80"
-              alt="Neha Verma, UI UX designer"
-            />
-            <div>
-              <h3>Neha Verma</h3>
-              <p>UI/UX Designer</p>
-            </div>
-          </article>
-          <article class="team-card">
-            <img
-              src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&q=80"
-              alt="Kabir Khan, backend developer"
-            />
-            <div>
-              <h3>Kabir Khan</h3>
-              <p>Backend Developer</p>
-            </div>
-          </article>
+
+        <div class="shuffle-grid" data-shuffle>
+          <figure class="shuffle-card" data-img="1">
+            <img src="assets/images/gym1.jpg" alt="Oxygen Gym cardio area with treadmills and ellipticals" />
+            <figcaption>Cardio Zone</figcaption>
+          </figure>
+          <figure class="shuffle-card" data-img="2">
+            <img src="assets/images/gym2.jpg" alt="Members running on treadmills at Oxygen Gym" />
+            <figcaption>Treadmill Floor</figcaption>
+          </figure>
+          <figure class="shuffle-card" data-img="3">
+            <img src="assets/images/gym3.jpg" alt="Oxygen Gym strength training area" />
+            <figcaption>Strength Hall</figcaption>
+          </figure>
+          <figure class="shuffle-card" data-img="4">
+            <img src="assets/images/gym4.jpg" alt="Dumbbell rack at Oxygen Gym" />
+            <figcaption>Free Weights</figcaption>
+          </figure>
         </div>
       </section>
 
-      <section class="section works-section" id="works">
+      <!-- Dumbbell falls and breaks floor with dust -->
+      <section class="section power-section" id="power">
         <div class="section-heading">
-          <p class="eyebrow">Our Works</p>
-          <h2>Hamare latest website projects</h2>
-          <p>
-            Portfolio, business, ecommerce aur landing page designs jo speed,
-            style aur trust par focus karte hain.
-          </p>
+          <p class="eyebrow">Raw Power</p>
+          <h2>When the dumbbell drops, <span class="accent">the floor shakes</span></h2>
+          <p class="muted">Scroll down and watch — Oxygen Gym power in live action.</p>
         </div>
-        <div class="works-grid">
-          <article class="work-card">
-            <span class="work-number">01</span>
-            <h3>Business Landing Page</h3>
-            <p>High-converting page with modern blue visuals and clear CTA.</p>
+
+        <div class="power-stage" data-power-stage>
+          <div class="dumbbell" aria-hidden="true">
+            <svg viewBox="0 0 220 90" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="weight" x1="0" x2="0" y1="0" y2="1">
+                  <stop offset="0%" stop-color="#3a3a3a" />
+                  <stop offset="50%" stop-color="#111111" />
+                  <stop offset="100%" stop-color="#000000" />
+                </linearGradient>
+                <linearGradient id="bar" x1="0" x2="0" y1="0" y2="1">
+                  <stop offset="0%" stop-color="#ffffff" />
+                  <stop offset="100%" stop-color="#a8a8a8" />
+                </linearGradient>
+              </defs>
+              <rect x="60" y="38" width="100" height="14" rx="3" fill="url(#bar)" />
+              <rect x="10" y="14" width="42" height="62" rx="6" fill="url(#weight)" />
+              <rect x="168" y="14" width="42" height="62" rx="6" fill="url(#weight)" />
+              <rect x="2" y="22" width="14" height="46" rx="4" fill="#000" />
+              <rect x="204" y="22" width="14" height="46" rx="4" fill="#000" />
+            </svg>
+          </div>
+
+          <div class="floor">
+            <div class="cracks" aria-hidden="true">
+              <span class="crack c1"></span>
+              <span class="crack c2"></span>
+              <span class="crack c3"></span>
+              <span class="crack c4"></span>
+              <span class="crack c5"></span>
+              <span class="crack c6"></span>
+            </div>
+            <div class="dust" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+
+          <div class="impact-flash" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <!-- Membership -->
+      <section class="section membership-section" id="membership">
+        <div class="section-heading">
+          <p class="eyebrow">Memberships</p>
+          <h2>Choose your <span class="accent">power plan</span></h2>
+          <p class="muted">Flexible plans — pick the one that fits your goals.</p>
+        </div>
+
+        <div class="plans">
+          <article class="plan">
+            <div class="plan-badge">Monthly</div>
+            <div class="plan-price"><span class="rupee">₹</span>1,000<span class="per">/month</span></div>
+            <ul class="plan-features">
+              <li>Full gym access</li>
+              <li>All cardio &amp; strength equipment</li>
+              <li>Locker room access</li>
+              <li>Free trial PT session</li>
+            </ul>
+            <a class="plan-cta" href="https://wa.me/917428708037?text=Hi%20Oxygen%20Gym%2C%20I%20want%20the%20Monthly%20%E2%82%B91000%20plan" target="_blank" rel="noopener">Join Monthly</a>
           </article>
-          <article class="work-card">
-            <span class="work-number">02</span>
-            <h3>Portfolio Website</h3>
-            <p>Personal brand showcase with animation and project gallery.</p>
+
+          <article class="plan plan-popular">
+            <div class="plan-tag">Most Popular</div>
+            <div class="plan-badge">Half-Yearly</div>
+            <div class="plan-price"><span class="rupee">₹</span>5,500<span class="per">/6 months</span></div>
+            <ul class="plan-features">
+              <li>Everything in Monthly</li>
+              <li>Save <strong>₹500</strong> vs monthly</li>
+              <li>Personal diet chart</li>
+              <li>2 free PT sessions / month</li>
+            </ul>
+            <a class="plan-cta" href="https://wa.me/917428708037?text=Hi%20Oxygen%20Gym%2C%20I%20want%20the%20Half-Yearly%20%E2%82%B95500%20plan" target="_blank" rel="noopener">Join Half-Yearly</a>
           </article>
-          <article class="work-card">
-            <span class="work-number">03</span>
-            <h3>Ecommerce UI</h3>
-            <p>Clean product layout, mobile-first design and easy checkout.</p>
+
+          <article class="plan">
+            <div class="plan-badge">Yearly</div>
+            <div class="plan-price"><span class="rupee">₹</span>10,000<span class="per">/year</span></div>
+            <ul class="plan-features">
+              <li>Everything in Half-Yearly</li>
+              <li>Save <strong>₹2,000</strong> vs monthly</li>
+              <li>Unlimited PT sessions</li>
+              <li>Free Oxygen Gym t-shirt</li>
+            </ul>
+            <a class="plan-cta" href="https://wa.me/917428708037?text=Hi%20Oxygen%20Gym%2C%20I%20want%20the%20Yearly%20%E2%82%B910000%20plan" target="_blank" rel="noopener">Join Yearly</a>
           </article>
         </div>
       </section>
 
-      <section class="section profession-section" id="profession">
-        <div class="profession-content">
-          <p class="eyebrow">Our Profession</p>
-          <h2>Hum professional web developers hain</h2>
-          <p>
-            Hamara kaam websites ko sirf beautiful banana nahi, balki fast,
-            responsive aur user-friendly banana hai. Hum planning, design,
-            coding, launch aur maintenance tak complete support dete hain.
-          </p>
-          <div class="skill-list">
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>JavaScript</span>
-            <span>Responsive Design</span>
-            <span>SEO Ready</span>
-          </div>
-        </div>
-        <div class="stats-card">
-          <div>
-            <strong>25+</strong>
-            <span>Projects</span>
-          </div>
-          <div>
-            <strong>3+</strong>
-            <span>Team Partners</span>
-          </div>
-          <div>
-            <strong>100%</strong>
-            <span>Creative Focus</span>
-          </div>
-        </div>
-      </section>
-
+      <!-- Contact -->
       <section class="section contact-section" id="contact">
-        <div class="contact-panel">
-          <div>
-            <p class="eyebrow">Contact</p>
-            <h2>Apna project start karein</h2>
-            <p>
-              Website, portfolio ya business landing page ke liye humse contact
-              karein.
-            </p>
+        <div class="section-heading">
+          <p class="eyebrow">Get in touch</p>
+          <h2>Ready to start? <span class="accent">Message us on WhatsApp</span></h2>
+          <p class="muted">We'll help you kickstart your fitness journey.</p>
+        </div>
+
+        <div class="contact-card">
+          <a class="whatsapp-cta" href="https://wa.me/917428708037?text=Hi%20Oxygen%20Gym%2C%20I%20want%20to%20know%20more" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+            <svg class="wa-icon" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path
+                fill="#25D366"
+                d="M16 .5C7.45.5.5 7.45.5 16c0 2.82.74 5.57 2.16 8L.5 31.5l7.69-2.02A15.43 15.43 0 0 0 16 31.5C24.55 31.5 31.5 24.55 31.5 16S24.55.5 16 .5Zm0 28.07c-2.49 0-4.92-.67-7.05-1.94l-.5-.3-4.56 1.2 1.22-4.43-.33-.52A12.55 12.55 0 1 1 28.57 16 12.59 12.59 0 0 1 16 28.57Z"
+              />
+              <path
+                fill="#25D366"
+                d="M23.4 19.16c-.4-.2-2.37-1.17-2.74-1.3-.37-.13-.63-.2-.9.2-.27.4-1.03 1.3-1.27 1.57-.23.27-.47.3-.87.1-.4-.2-1.7-.63-3.23-2-1.2-1.07-2-2.4-2.24-2.8-.23-.4-.02-.62.17-.82.18-.18.4-.47.6-.7.2-.23.27-.4.4-.67.13-.27.07-.5-.03-.7-.1-.2-.9-2.17-1.23-2.97-.32-.78-.65-.67-.9-.68-.23-.01-.5-.01-.77-.01-.27 0-.7.1-1.07.5-.37.4-1.4 1.37-1.4 3.34s1.43 3.87 1.63 4.14c.2.27 2.82 4.3 6.83 6.03.95.41 1.7.66 2.28.85.96.3 1.83.26 2.52.16.77-.12 2.37-.97 2.7-1.9.33-.93.33-1.73.23-1.9-.1-.17-.37-.27-.77-.47Z"
+              />
+            </svg>
+            <div class="wa-text">
+              <span class="wa-label">WhatsApp us</span>
+              <span class="wa-number">+91 74287 08037</span>
+            </div>
+            <span class="wa-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <div class="contact-meta">
+            <div>
+              <strong>Phone</strong>
+              <a href="tel:+917428708037">+91 74287 08037</a>
+            </div>
+            <div>
+              <strong>Hours</strong>
+              <span>6:00 AM – 11:00 PM (Daily)</span>
+            </div>
+            <div>
+              <strong>Follow</strong>
+              <span>@oxygen.gym</span>
+            </div>
           </div>
-          <form class="contact-form">
-            <label>
-              Name
-              <input type="text" name="name" placeholder="Your name" />
-            </label>
-            <label>
-              Email
-              <input type="email" name="email" placeholder="you@example.com" />
-            </label>
-            <label>
-              Message
-              <textarea name="message" rows="4" placeholder="Tell us about your project"></textarea>
-            </label>
-            <button type="submit">Send Message</button>
-          </form>
         </div>
       </section>
     </main>
 
-    <footer>
-      <p>© 2026 The Developers. Designed with passion in blue.</p>
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Oxygen Gym. Built with sweat &amp; iron.</p>
     </footer>
+
+    <!-- Floating WhatsApp button -->
+    <a class="wa-float" href="https://wa.me/917428708037" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+      <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path
+          fill="#fff"
+          d="M16 .5C7.45.5.5 7.45.5 16c0 2.82.74 5.57 2.16 8L.5 31.5l7.69-2.02A15.43 15.43 0 0 0 16 31.5C24.55 31.5 31.5 24.55 31.5 16S24.55.5 16 .5Zm7.4 18.66c-.4-.2-2.37-1.17-2.74-1.3-.37-.13-.63-.2-.9.2-.27.4-1.03 1.3-1.27 1.57-.23.27-.47.3-.87.1-.4-.2-1.7-.63-3.23-2-1.2-1.07-2-2.4-2.24-2.8-.23-.4-.02-.62.17-.82.18-.18.4-.47.6-.7.2-.23.27-.4.4-.67.13-.27.07-.5-.03-.7-.1-.2-.9-2.17-1.23-2.97-.32-.78-.65-.67-.9-.68-.23-.01-.5-.01-.77-.01-.27 0-.7.1-1.07.5-.37.4-1.4 1.37-1.4 3.34s1.43 3.87 1.63 4.14c.2.27 2.82 4.3 6.83 6.03 4.01 1.73 4.01 1.16 4.73 1.08.72-.07 2.37-.97 2.7-1.9.33-.93.33-1.73.23-1.9Z"
+        />
+      </svg>
+    </a>
 
     <script src="script.js"></script>
   </body>
