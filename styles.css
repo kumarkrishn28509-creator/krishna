@@ -1,27 +1,28 @@
 /* ============================================
-   Oxygen Gym — pinkish theme, intro animation,
-   shuffling gallery, falling dumbbell, plans,
-   WhatsApp contact, custom 3D cursor.
+   Oxygen Gym — monochrome (black & white) theme,
+   intro animation, shuffling gallery, falling
+   dumbbell, plans, WhatsApp contact, 3D cursor.
    ============================================ */
 
 :root {
-  --pink-50: #fff0f7;
-  --pink-100: #ffd9ec;
-  --pink-200: #ffb1d6;
-  --pink-300: #ff80bc;
-  --pink-400: #ff4ea0;
-  --pink-500: #ff2a8a;
-  --pink-600: #e6157a;
-  --pink-700: #a8005a;
-  --pink-900: #3a0017;
+  /* Black & white palette — pink replaced 1:1 with greyscale */
+  --pink-50:  #ffffff;
+  --pink-100: #f5f5f5;
+  --pink-200: #e5e5e5;
+  --pink-300: #cccccc;
+  --pink-400: #a3a3a3;
+  --pink-500: #ffffff;
+  --pink-600: #d4d4d4;
+  --pink-700: #525252;
+  --pink-900: #0a0a0a;
 
-  --bg: #1a0010;
-  --bg-soft: #2a0019;
-  --ink: #fff5fb;
-  --muted: #ffd4ea;
-  --line: rgba(255, 180, 215, 0.22);
-  --card: rgba(255, 255, 255, 0.06);
-  --shadow: 0 28px 80px rgba(255, 42, 138, 0.18);
+  --bg: #0a0a0a;
+  --bg-soft: #161616;
+  --ink: #ffffff;
+  --muted: #c8c8c8;
+  --line: rgba(255, 255, 255, 0.18);
+  --card: rgba(255, 255, 255, 0.05);
+  --shadow: 0 28px 80px rgba(0, 0, 0, 0.55);
 }
 
 * {
@@ -36,9 +37,9 @@ html {
 
 body {
   background:
-    radial-gradient(60rem 40rem at 80% -10%, rgba(255, 80, 160, 0.25), transparent 60%),
-    radial-gradient(50rem 40rem at -10% 30%, rgba(255, 130, 200, 0.18), transparent 60%),
-    linear-gradient(160deg, #170010 0%, var(--bg) 40%, #2a0019 100%);
+    radial-gradient(60rem 40rem at 80% -10%, rgba(255, 255, 255, 0.07), transparent 60%),
+    radial-gradient(50rem 40rem at -10% 30%, rgba(255, 255, 255, 0.05), transparent 60%),
+    linear-gradient(160deg, #000000 0%, var(--bg) 40%, #141414 100%);
   color: var(--ink);
   cursor: none;
   font-family: "Poppins", system-ui, sans-serif;
@@ -79,10 +80,10 @@ a {
 .cursor3d .face {
   position: absolute;
   inset: 0;
-  border: 1px solid rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.85);
   background:
-    linear-gradient(135deg, rgba(255, 105, 180, 0.85), rgba(255, 30, 130, 0.85));
-  box-shadow: 0 0 18px rgba(255, 80, 160, 0.6);
+    linear-gradient(135deg, rgba(255, 255, 255, 0.95), rgba(0, 0, 0, 0.85));
+  box-shadow: 0 0 18px rgba(255, 255, 255, 0.45);
 }
 
 .cursor3d .front  { transform: translateZ(14px); }
@@ -97,9 +98,8 @@ a {
 }
 
 .cursor3d.is-hover .face {
-  background:
-    linear-gradient(135deg, rgba(255, 255, 255, 0.95), rgba(255, 105, 180, 0.95));
-  box-shadow: 0 0 26px rgba(255, 255, 255, 0.8);
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 0 26px rgba(255, 255, 255, 0.95);
 }
 
 .cursor3d-trail {
@@ -111,7 +111,7 @@ a {
   height: 60px;
   z-index: 9998;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(255, 80, 160, 0.4), transparent 70%);
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.35), transparent 70%);
   transform: translate(-50%, -50%);
   filter: blur(6px);
   transition: transform 0.18s ease-out;
@@ -135,7 +135,7 @@ a {
   inset: 0;
   z-index: 1000;
   overflow: hidden;
-  background: linear-gradient(180deg, #170010 0%, #2a0019 70%, #0a0007 100%);
+  background: linear-gradient(180deg, #0a0a0a 0%, #1a1a1a 70%, #000000 100%);
 }
 
 .intro.is-done {
@@ -152,8 +152,8 @@ a {
   position: absolute;
   inset: 0 0 35% 0;
   background:
-    radial-gradient(40rem 18rem at 50% 90%, rgba(255, 80, 160, 0.3), transparent 70%),
-    linear-gradient(180deg, #2a0019 0%, #3a0021 70%, #4a002a 100%);
+    radial-gradient(40rem 18rem at 50% 90%, rgba(255, 255, 255, 0.18), transparent 70%),
+    linear-gradient(180deg, #161616 0%, #1f1f1f 70%, #2a2a2a 100%);
 }
 
 .intro-road {
@@ -165,15 +165,15 @@ a {
   background:
     repeating-linear-gradient(
       90deg,
-      rgba(255, 255, 255, 0.7) 0,
-      rgba(255, 255, 255, 0.7) 40px,
+      rgba(255, 255, 255, 0.85) 0,
+      rgba(255, 255, 255, 0.85) 40px,
       transparent 40px,
       transparent 90px
     ) center 30%/100% 6px no-repeat,
-    linear-gradient(180deg, #1a0010 0%, #0a0007 100%);
+    linear-gradient(180deg, #161616 0%, #050505 100%);
 }
 
-/* Wall of pink bricks */
+/* Wall of stone bricks */
 .wall {
   position: absolute;
   top: 0;
@@ -191,14 +191,14 @@ a {
   inset: 0;
   background:
     /* mortar lines */
-    linear-gradient(#3a0021 2px, transparent 2px) 0 0/64px 32px,
-    linear-gradient(90deg, #3a0021 2px, transparent 2px) 0 0/64px 32px,
+    linear-gradient(#0a0a0a 2px, transparent 2px) 0 0/64px 32px,
+    linear-gradient(90deg, #0a0a0a 2px, transparent 2px) 0 0/64px 32px,
     /* alternating brick offset */
-    linear-gradient(#3a0021 2px, transparent 2px) 32px 16px/64px 32px,
-    linear-gradient(90deg, #3a0021 2px, transparent 2px) 32px 16px/64px 32px,
+    linear-gradient(#0a0a0a 2px, transparent 2px) 32px 16px/64px 32px,
+    linear-gradient(90deg, #0a0a0a 2px, transparent 2px) 32px 16px/64px 32px,
     /* brick color */
-    linear-gradient(180deg, #ff6fb5 0%, #e6157a 50%, #a8005a 100%);
-  box-shadow: inset 0 -20px 60px rgba(0, 0, 0, 0.4);
+    linear-gradient(180deg, #f5f5f5 0%, #c8c8c8 50%, #8a8a8a 100%);
+  box-shadow: inset 0 -20px 60px rgba(0, 0, 0, 0.45);
 }
 
 .crack-hole {
@@ -208,7 +208,7 @@ a {
   width: 0;
   height: 0;
   transform: translate(-50%, -50%);
-  background: radial-gradient(circle, #0a0007 0%, #2a0019 60%, transparent 100%);
+  background: radial-gradient(circle, #000000 0%, #1a1a1a 60%, transparent 100%);
   border-radius: 50%;
   opacity: 0;
   animation: holeGrow 0.5s ease 1.85s forwards;
@@ -244,9 +244,9 @@ a {
   height: 16px;
   left: 50%;
   top: 55%;
-  background: linear-gradient(135deg, #ff6fb5, #a8005a);
+  background: linear-gradient(135deg, #f0f0f0, #777777);
   border-radius: 3px;
-  box-shadow: inset 0 -2px 0 rgba(0,0,0,0.3);
+  box-shadow: inset 0 -2px 0 rgba(0,0,0,0.35);
   opacity: 0;
   transform: translate(-50%, -50%);
   animation: debrisFly 1.4s ease-out 1.9s forwards;
@@ -281,8 +281,8 @@ a {
   max-width: 540px;
   z-index: 4;
   transform: translateY(-50%);
-  filter: drop-shadow(0 30px 30px rgba(0,0,0,0.5))
-          drop-shadow(0 0 28px rgba(255, 80, 160, 0.55));
+  filter: drop-shadow(0 30px 30px rgba(0,0,0,0.55))
+          drop-shadow(0 0 28px rgba(255, 255, 255, 0.35));
   animation: carDrive 2.6s cubic-bezier(0.2, 0.7, 0.3, 1) 0s forwards;
 }
 
@@ -330,12 +330,12 @@ a {
   justify-content: center;
   gap: 0.05em;
   text-shadow:
-    0 0 30px rgba(255, 80, 160, 0.85),
-    0 0 60px rgba(255, 30, 130, 0.5);
+    0 0 30px rgba(255, 255, 255, 0.55),
+    0 0 60px rgba(255, 255, 255, 0.25);
 }
 
 .brand-name span {
-  background: linear-gradient(180deg, #fff 0%, #ffb1d6 50%, #ff2a8a 100%);
+  background: linear-gradient(180deg, #ffffff 0%, #d4d4d4 50%, #ffffff 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -361,7 +361,7 @@ a {
 
 .brand-tag {
   margin-top: 1rem;
-  color: var(--pink-100);
+  color: #d4d4d4;
   font-weight: 600;
   letter-spacing: 0.2em;
   text-transform: uppercase;
@@ -372,15 +372,15 @@ a {
 
 .scroll-hint {
   margin-top: 2.4rem;
-  color: var(--pink-100);
+  color: #ffffff;
   font-weight: 700;
   letter-spacing: 0.18em;
   font-size: 0.85rem;
   text-transform: uppercase;
-  border: 1px solid var(--pink-300);
+  border: 1px solid rgba(255, 255, 255, 0.65);
   border-radius: 999px;
   padding: 0.7rem 1.2rem;
-  background: rgba(255, 42, 138, 0.18);
+  background: rgba(255, 255, 255, 0.08);
   backdrop-filter: blur(4px);
   opacity: 0;
   animation: revealIn 0.8s ease 4s forwards, hintPulse 1.8s ease-in-out 4.8s infinite;
@@ -402,8 +402,8 @@ a {
   right: 1.2rem;
   z-index: 10;
   background: rgba(255, 255, 255, 0.08);
-  border: 1px solid var(--pink-300);
-  color: var(--pink-100);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  color: #ffffff;
   font: inherit;
   font-size: 0.8rem;
   font-weight: 600;
@@ -416,7 +416,7 @@ a {
 }
 
 .skip-intro:hover {
-  background: rgba(255, 80, 160, 0.3);
+  background: rgba(255, 255, 255, 0.2);
 }
 
 /* When intro is dismissed (.is-done body class), hide it */
@@ -427,7 +427,7 @@ body.intro-done .intro { display: none; }
    ============================================ */
 .site-header {
   backdrop-filter: blur(18px);
-  background: rgba(26, 0, 16, 0.7);
+  background: rgba(0, 0, 0, 0.7);
   border-bottom: 1px solid var(--line);
   position: sticky;
   top: 0;
@@ -453,17 +453,17 @@ body.intro-done .intro { display: none; }
 }
 
 .brand-mark {
-  background: linear-gradient(135deg, var(--pink-300), var(--pink-500));
+  background: linear-gradient(135deg, #ffffff, #cccccc);
   border-radius: 0.6rem;
-  color: #fff;
+  color: #000;
   font-family: "Bebas Neue", sans-serif;
   font-size: 1rem;
   padding: 0.25rem 0.55rem;
-  box-shadow: 0 6px 20px rgba(255, 42, 138, 0.45);
+  box-shadow: 0 6px 20px rgba(255, 255, 255, 0.18);
 }
 
 .brand-text {
-  background: linear-gradient(135deg, #fff, var(--pink-200));
+  background: linear-gradient(135deg, #ffffff, #c4c4c4);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -499,18 +499,19 @@ body.intro-done .intro { display: none; }
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(30rem 20rem at 20% 30%, rgba(255, 80, 160, 0.25), transparent 70%),
-    radial-gradient(40rem 22rem at 90% 10%, rgba(255, 180, 215, 0.2), transparent 70%);
+    radial-gradient(30rem 20rem at 20% 30%, rgba(255, 255, 255, 0.08), transparent 70%),
+    radial-gradient(40rem 22rem at 90% 10%, rgba(255, 255, 255, 0.05), transparent 70%);
   pointer-events: none;
 }
 
 .eyebrow {
-  color: var(--pink-300);
+  color: #ffffff;
   font-size: 0.82rem;
   font-weight: 700;
   letter-spacing: 0.2em;
   margin-bottom: 0.8rem;
   text-transform: uppercase;
+  opacity: 0.85;
 }
 
 .hero-title {
@@ -522,7 +523,7 @@ body.intro-done .intro { display: none; }
 }
 
 .accent {
-  background: linear-gradient(135deg, var(--pink-200), var(--pink-500));
+  background: linear-gradient(135deg, #ffffff, #a3a3a3);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -554,13 +555,13 @@ body.intro-done .intro { display: none; }
 }
 
 .primary-button {
-  background: linear-gradient(135deg, var(--pink-400), var(--pink-600));
-  box-shadow: 0 18px 44px rgba(255, 42, 138, 0.4);
-  color: #fff;
+  background: linear-gradient(135deg, #ffffff, #d4d4d4);
+  box-shadow: 0 18px 44px rgba(255, 255, 255, 0.18);
+  color: #000;
 }
 
 .secondary-button {
-  border: 1px solid var(--pink-300);
+  border: 1px solid rgba(255, 255, 255, 0.6);
   color: #fff;
 }
 
@@ -584,7 +585,7 @@ body.intro-done .intro { display: none; }
 }
 
 .hero-stats strong {
-  color: var(--pink-200);
+  color: #ffffff;
   display: block;
   font-family: "Bebas Neue", sans-serif;
   font-size: 1.8rem;
@@ -652,7 +653,7 @@ body.intro-done .intro { display: none; }
 }
 
 .shuffle-card figcaption {
-  background: linear-gradient(0deg, rgba(58, 0, 33, 0.85), transparent);
+  background: linear-gradient(0deg, rgba(0, 0, 0, 0.88), transparent);
   bottom: 0;
   color: #fff;
   font-weight: 600;
@@ -666,8 +667,9 @@ body.intro-done .intro { display: none; }
 }
 
 .shuffle-card:hover {
-  box-shadow: 0 24px 60px rgba(255, 42, 138, 0.35);
+  box-shadow: 0 24px 60px rgba(255, 255, 255, 0.15);
   filter: brightness(1.05);
+  border-color: rgba(255, 255, 255, 0.45);
 }
 
 .shuffle-card.is-shuffling {
@@ -685,7 +687,7 @@ body.intro-done .intro { display: none; }
    ============================================ */
 .power-section {
   background:
-    radial-gradient(30rem 20rem at 50% 50%, rgba(255, 80, 160, 0.15), transparent 70%);
+    radial-gradient(30rem 20rem at 50% 50%, rgba(255, 255, 255, 0.06), transparent 70%);
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
   border-radius: 2rem;
@@ -699,8 +701,8 @@ body.intro-done .intro { display: none; }
   border-radius: 1.4rem;
   overflow: hidden;
   background:
-    linear-gradient(180deg, rgba(0,0,0,0) 60%, rgba(0,0,0,0.4) 100%),
-    linear-gradient(180deg, #240016 0%, #3a0021 100%);
+    linear-gradient(180deg, rgba(0,0,0,0) 60%, rgba(0,0,0,0.5) 100%),
+    linear-gradient(180deg, #1a1a1a 0%, #050505 100%);
   border: 1px solid var(--line);
 }
 
@@ -735,13 +737,13 @@ body.intro-done .intro { display: none; }
   background:
     repeating-linear-gradient(
       90deg,
-      rgba(255, 180, 215, 0.04) 0,
-      rgba(255, 180, 215, 0.04) 80px,
+      rgba(255, 255, 255, 0.04) 0,
+      rgba(255, 255, 255, 0.04) 80px,
       transparent 80px,
       transparent 160px
     ),
-    linear-gradient(180deg, #2a0019 0%, #1a0010 100%);
-  border-top: 2px solid rgba(255, 180, 215, 0.15);
+    linear-gradient(180deg, #1c1c1c 0%, #0a0a0a 100%);
+  border-top: 2px solid rgba(255, 255, 255, 0.18);
 }
 
 .cracks {
@@ -799,7 +801,7 @@ body.intro-done .intro { display: none; }
   width: 14px;
   height: 14px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(255, 220, 235, 0.9), rgba(255, 180, 215, 0.05) 70%);
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.92), rgba(255, 255, 255, 0.05) 70%);
   opacity: 0;
 }
 
@@ -838,7 +840,7 @@ body.intro-done .intro { display: none; }
   bottom: 28%;
   width: 20px;
   height: 20px;
-  background: radial-gradient(circle, rgba(255, 255, 255, 0.9), rgba(255, 80, 160, 0.7) 40%, transparent 70%);
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0.5) 40%, transparent 70%);
   border-radius: 50%;
   transform: translateX(-50%);
   opacity: 0;
@@ -878,7 +880,7 @@ body.intro-done .intro { display: none; }
 }
 
 .plan {
-  background: linear-gradient(180deg, rgba(255, 80, 160, 0.10), rgba(255, 80, 160, 0.02));
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.015));
   border: 1px solid var(--line);
   border-radius: 1.4rem;
   padding: 2rem 1.6rem;
@@ -888,22 +890,22 @@ body.intro-done .intro { display: none; }
 
 .plan:hover {
   transform: translateY(-6px);
-  box-shadow: 0 24px 60px rgba(255, 42, 138, 0.25);
-  border-color: var(--pink-300);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+  border-color: rgba(255, 255, 255, 0.5);
 }
 
 .plan-popular {
-  background: linear-gradient(180deg, rgba(255, 80, 160, 0.22), rgba(255, 42, 138, 0.06));
-  border-color: var(--pink-400);
-  box-shadow: 0 20px 50px rgba(255, 42, 138, 0.25);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0.03));
+  border-color: rgba(255, 255, 255, 0.65);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
 }
 
 .plan-tag {
   position: absolute;
   top: -0.7rem;
   right: 1rem;
-  background: linear-gradient(135deg, var(--pink-400), var(--pink-600));
-  color: #fff;
+  background: #ffffff;
+  color: #000;
   font-size: 0.7rem;
   font-weight: 700;
   letter-spacing: 0.16em;
@@ -913,12 +915,13 @@ body.intro-done .intro { display: none; }
 }
 
 .plan-badge {
-  color: var(--pink-200);
+  color: #ffffff;
   font-weight: 700;
   letter-spacing: 0.18em;
   text-transform: uppercase;
   font-size: 0.78rem;
   margin-bottom: 0.8rem;
+  opacity: 0.85;
 }
 
 .plan-price {
@@ -933,7 +936,7 @@ body.intro-done .intro { display: none; }
 }
 
 .plan-price .rupee {
-  color: var(--pink-300);
+  color: #d4d4d4;
   font-size: 0.6em;
   margin-right: 0.1em;
 }
@@ -960,16 +963,16 @@ body.intro-done .intro { display: none; }
 
 .plan-features li::before {
   content: "✓";
-  color: var(--pink-300);
+  color: #ffffff;
   font-weight: 800;
   position: absolute;
   left: 0;
 }
 
 .plan-cta {
-  background: linear-gradient(135deg, var(--pink-400), var(--pink-600));
+  background: linear-gradient(135deg, #ffffff, #d4d4d4);
   border-radius: 999px;
-  color: #fff;
+  color: #000;
   display: block;
   font-weight: 700;
   padding: 0.85rem 1.2rem;
@@ -979,14 +982,14 @@ body.intro-done .intro { display: none; }
 
 .plan-cta:hover {
   transform: translateY(-3px);
-  box-shadow: 0 16px 40px rgba(255, 42, 138, 0.45);
+  box-shadow: 0 16px 40px rgba(255, 255, 255, 0.3);
 }
 
 /* ============================================
    Contact
    ============================================ */
 .contact-card {
-  background: linear-gradient(135deg, rgba(255, 80, 160, 0.14), rgba(255, 80, 160, 0.04));
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02));
   border: 1px solid var(--line);
   border-radius: 1.4rem;
   padding: 2rem;
@@ -1064,11 +1067,12 @@ body.intro-done .intro { display: none; }
 }
 
 .contact-meta strong {
-  color: var(--pink-200);
+  color: #ffffff;
   display: block;
   font-size: 0.78rem;
   letter-spacing: 0.16em;
   text-transform: uppercase;
+  opacity: 0.85;
 }
 
 .contact-meta a,
