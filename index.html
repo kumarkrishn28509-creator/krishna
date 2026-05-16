@@ -3,23 +3,26 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>The Developers | Web Development Team</title>
+    <title>Krishn Development | Web Design & Development</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <div class="cursor-circle" id="cursorCircle"></div>
+    <div class="cursor-dot" id="cursorDot"></div>
+
     <header class="site-header">
-      <nav class="navbar" aria-label="Primary navigation">
-        <a class="brand" href="#home">The Developers</a>
+      <nav class="navbar">
+        <a class="brand" href="#home">KD</a>
         <div class="nav-links">
-          <a href="#team">Team</a>
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
           <a href="#works">Works</a>
-          <a href="#profession">Profession</a>
           <a href="#contact">Contact</a>
         </div>
       </nav>
@@ -27,173 +30,219 @@
 
     <main>
       <section class="hero" id="home">
-        <div class="hero-glow hero-glow-one"></div>
-        <div class="hero-glow hero-glow-two"></div>
+        <div class="hero-bg-grid"></div>
         <div class="hero-content">
-          <p class="eyebrow">Creative Web Development Team</p>
-          <h1>
-            <span class="intro-text">Welcome to</span>
-            <span class="animated-name" aria-label="The Developers">
-              <span>T</span><span>h</span><span>e</span>
-              <span>D</span><span>e</span><span>v</span><span>e</span><span>l</span><span>o</span><span>p</span><span>e</span><span>r</span><span>s</span>
-            </span>
+          <div class="hero-label">Web Design & Development Studio</div>
+          <h1 class="hero-title">
+            <span class="title-line">KRISHN</span>
+            <span class="title-line title-outline">DEVELOPMENT</span>
           </h1>
-          <p class="hero-description">
-            Hum modern websites, responsive interfaces aur powerful digital
-            experiences banate hain jo business ko online grow karte hain.
+          <p class="hero-subtitle">
+            We craft stunning, high-performance websites that elevate your brand
+            and drive real business growth. From concept to launch, every pixel
+            is designed with purpose.
           </p>
           <div class="hero-actions">
-            <a class="primary-button" href="#works">See Our Works</a>
-            <a class="secondary-button" href="#contact">Contact Us</a>
+            <a class="btn-primary" href="#works">View Our Work</a>
+            <a class="btn-outline" href="#contact">Get In Touch</a>
           </div>
-        </div>
-        <div class="hero-card" aria-label="Developer dashboard preview">
-          <div class="card-topbar">
-            <span></span><span></span><span></span>
+          <div class="hero-stats">
+            <div class="stat">
+              <span class="stat-number">50+</span>
+              <span class="stat-label">Projects Delivered</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">100%</span>
+              <span class="stat-label">Client Satisfaction</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">3+</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
           </div>
-          <pre><code>&lt;section class="dream"&gt;
-  &lt;design&gt;Beautiful UI&lt;/design&gt;
-  &lt;code&gt;Clean Website&lt;/code&gt;
-  &lt;launch&gt;Fast Delivery&lt;/launch&gt;
-&lt;/section&gt;</code></pre>
         </div>
       </section>
 
-      <section class="section team-section" id="team">
-        <div class="section-heading">
-          <p class="eyebrow">Development Partners</p>
-          <h2>Hamari development team ke partners</h2>
-          <p>
-            Skilled designers, developers aur creators jo har project ko
-            professional finish dete hain.
-          </p>
-        </div>
-        <div class="team-grid">
-          <article class="team-card">
-            <img
-              src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80"
-              alt="Aarav Sharma, frontend developer"
-            />
-            <div>
-              <h3>Aarav Sharma</h3>
-              <p>Frontend Developer</p>
+      <section class="section about-section" id="about">
+        <div class="section-label">About Us</div>
+        <div class="about-grid">
+          <div class="about-text">
+            <h2>We Build Websites That <span class="text-accent">Stand Out</span></h2>
+            <p>
+              Krishn Development is a professional web design and development
+              studio. We specialize in creating modern, responsive, and visually
+              striking websites that help businesses establish a powerful online
+              presence.
+            </p>
+            <p>
+              Our approach combines clean code, creative design, and strategic
+              thinking to deliver websites that not only look amazing but also
+              perform exceptionally well across all devices and platforms.
+            </p>
+            <div class="tech-stack">
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">Responsive Design</span>
+              <span class="tech-tag">UI/UX</span>
+              <span class="tech-tag">SEO</span>
+              <span class="tech-tag">Performance</span>
             </div>
-          </article>
-          <article class="team-card">
-            <img
-              src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=80"
-              alt="Neha Verma, UI UX designer"
-            />
-            <div>
-              <h3>Neha Verma</h3>
-              <p>UI/UX Designer</p>
+          </div>
+          <div class="about-features">
+            <div class="feature-card">
+              <div class="feature-icon">01</div>
+              <h3>Custom Design</h3>
+              <p>Every website is uniquely crafted to match your brand identity and business goals.</p>
             </div>
-          </article>
-          <article class="team-card">
-            <img
-              src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&q=80"
-              alt="Kabir Khan, backend developer"
-            />
-            <div>
-              <h3>Kabir Khan</h3>
-              <p>Backend Developer</p>
+            <div class="feature-card">
+              <div class="feature-icon">02</div>
+              <h3>Clean Code</h3>
+              <p>We write semantic, maintainable code that ensures fast loading and easy updates.</p>
             </div>
-          </article>
+            <div class="feature-card">
+              <div class="feature-icon">03</div>
+              <h3>Responsive</h3>
+              <p>Your website will look perfect on every screen size, from mobile to desktop.</p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">04</div>
+              <h3>Fast Delivery</h3>
+              <p>We deliver projects on time without compromising on quality or attention to detail.</p>
+            </div>
+          </div>
         </div>
       </section>
 
       <section class="section works-section" id="works">
-        <div class="section-heading">
-          <p class="eyebrow">Our Works</p>
-          <h2>Hamare latest website projects</h2>
-          <p>
-            Portfolio, business, ecommerce aur landing page designs jo speed,
-            style aur trust par focus karte hain.
-          </p>
-        </div>
+        <div class="section-label">Our Work</div>
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-desc">
+          A showcase of websites we have designed and developed for clients
+          across different industries.
+        </p>
         <div class="works-grid">
           <article class="work-card">
-            <span class="work-number">01</span>
-            <h3>Business Landing Page</h3>
-            <p>High-converting page with modern blue visuals and clear CTA.</p>
+            <div class="work-preview">
+              <div class="work-browser">
+                <div class="browser-dots"><span></span><span></span><span></span></div>
+                <div class="browser-content gradient-1">
+                  <div class="mock-nav"></div>
+                  <div class="mock-hero-text"></div>
+                  <div class="mock-hero-sub"></div>
+                  <div class="mock-btn"></div>
+                </div>
+              </div>
+            </div>
+            <div class="work-info">
+              <span class="work-tag">Landing Page</span>
+              <h3>Business Landing Page</h3>
+              <p>A high-converting landing page with modern visuals, compelling copy, and clear call-to-action buttons designed to maximize conversions.</p>
+            </div>
           </article>
           <article class="work-card">
-            <span class="work-number">02</span>
-            <h3>Portfolio Website</h3>
-            <p>Personal brand showcase with animation and project gallery.</p>
+            <div class="work-preview">
+              <div class="work-browser">
+                <div class="browser-dots"><span></span><span></span><span></span></div>
+                <div class="browser-content gradient-2">
+                  <div class="mock-nav"></div>
+                  <div class="mock-grid">
+                    <div></div><div></div><div></div><div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="work-info">
+              <span class="work-tag">Portfolio</span>
+              <h3>Creative Portfolio</h3>
+              <p>A sleek portfolio website with smooth animations, project galleries, and an elegant design that showcases creative work beautifully.</p>
+            </div>
           </article>
           <article class="work-card">
-            <span class="work-number">03</span>
-            <h3>Ecommerce UI</h3>
-            <p>Clean product layout, mobile-first design and easy checkout.</p>
+            <div class="work-preview">
+              <div class="work-browser">
+                <div class="browser-dots"><span></span><span></span><span></span></div>
+                <div class="browser-content gradient-3">
+                  <div class="mock-nav"></div>
+                  <div class="mock-products">
+                    <div></div><div></div><div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="work-info">
+              <span class="work-tag">E-commerce</span>
+              <h3>Online Store</h3>
+              <p>A clean and intuitive e-commerce interface with mobile-first design, product filtering, and a streamlined checkout experience.</p>
+            </div>
           </article>
-        </div>
-      </section>
-
-      <section class="section profession-section" id="profession">
-        <div class="profession-content">
-          <p class="eyebrow">Our Profession</p>
-          <h2>Hum professional web developers hain</h2>
-          <p>
-            Hamara kaam websites ko sirf beautiful banana nahi, balki fast,
-            responsive aur user-friendly banana hai. Hum planning, design,
-            coding, launch aur maintenance tak complete support dete hain.
-          </p>
-          <div class="skill-list">
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>JavaScript</span>
-            <span>Responsive Design</span>
-            <span>SEO Ready</span>
-          </div>
-        </div>
-        <div class="stats-card">
-          <div>
-            <strong>25+</strong>
-            <span>Projects</span>
-          </div>
-          <div>
-            <strong>3+</strong>
-            <span>Team Partners</span>
-          </div>
-          <div>
-            <strong>100%</strong>
-            <span>Creative Focus</span>
-          </div>
+          <article class="work-card">
+            <div class="work-preview">
+              <div class="work-browser">
+                <div class="browser-dots"><span></span><span></span><span></span></div>
+                <div class="browser-content gradient-4">
+                  <div class="mock-nav"></div>
+                  <div class="mock-dashboard">
+                    <div></div><div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="work-info">
+              <span class="work-tag">Web App</span>
+              <h3>SaaS Dashboard</h3>
+              <p>A modern dashboard interface with data visualization, intuitive navigation, and a clean layout for managing business operations.</p>
+            </div>
+          </article>
         </div>
       </section>
 
       <section class="section contact-section" id="contact">
-        <div class="contact-panel">
-          <div>
-            <p class="eyebrow">Contact</p>
-            <h2>Apna project start karein</h2>
+        <div class="contact-wrapper">
+          <div class="contact-info">
+            <div class="section-label">Contact</div>
+            <h2>Let's Build Something <span class="text-accent">Amazing</span></h2>
             <p>
-              Website, portfolio ya business landing page ke liye humse contact
-              karein.
+              Have a project in mind? Whether you need a brand new website,
+              a redesign, or a custom web application, we would love to hear
+              from you. Let's turn your vision into reality.
             </p>
+            <div class="contact-details">
+              <div class="contact-item">
+                <span class="contact-icon">&#9993;</span>
+                <span>hello@krishndev.com</span>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon">&#9742;</span>
+                <span>+91 98765 43210</span>
+              </div>
+            </div>
           </div>
-          <form class="contact-form">
-            <label>
-              Name
-              <input type="text" name="name" placeholder="Your name" />
-            </label>
-            <label>
-              Email
-              <input type="email" name="email" placeholder="you@example.com" />
-            </label>
-            <label>
-              Message
-              <textarea name="message" rows="4" placeholder="Tell us about your project"></textarea>
-            </label>
-            <button type="submit">Send Message</button>
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your full name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell us about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn-primary btn-full">Send Message</button>
           </form>
         </div>
       </section>
     </main>
 
     <footer>
-      <p>© 2026 The Developers. Designed with passion in blue.</p>
+      <div class="footer-content">
+        <span class="footer-brand">Krishn Development</span>
+        <p>&copy; 2026 Krishn Development. All rights reserved.</p>
+      </div>
     </footer>
 
     <script src="script.js"></script>
